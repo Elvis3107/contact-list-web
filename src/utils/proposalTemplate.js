@@ -1,9 +1,12 @@
 export const proposalTemplateFilename = 'project-proposal-template.doc';
+export const proposalTemplateMimeType = 'application/msword;charset=utf-8';
 
 export const proposalTemplateContent = `<!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word">
   <head>
     <meta charset="utf-8" />
+    <meta name="ProgId" content="Word.Document" />
+    <meta name="Generator" content="Microsoft Word 15" />
     <title>Project Proposal Template</title>
   </head>
   <body>

@@ -3,7 +3,7 @@ import { Table } from 'semantic-ui-react'
 import { Link } from 'react-router-dom';
 import { Button } from 'semantic-ui-react'
 import ContactService from '../services/contact.service'
-import { proposalTemplateContent, proposalTemplateFilename } from '../utils/proposalTemplate';
+import { proposalTemplateContent, proposalTemplateFilename, proposalTemplateMimeType } from '../utils/proposalTemplate';
 
 
 
@@ -36,7 +36,7 @@ export default function ContactView() {
     }
 
     const downloadProposalTemplate = () => {
-        const blob = new Blob([proposalTemplateContent], { type: 'application/msword;charset=utf-8' });
+        const blob = new Blob([proposalTemplateContent], { type: proposalTemplateMimeType });
         const url = window.URL.createObjectURL(blob);
         const link = document.createElement('a');
         link.href = url;
@@ -58,9 +58,7 @@ export default function ContactView() {
         <div>
 
             <div className="action-bar">
-                <Link to='/contact-create'>
-                    <a>Create Contact</a>
-                </Link>
+                <Link to='/contact-create'>Create Contact</Link>
                 <Button className="template-button" onClick={downloadProposalTemplate}>
                     Download Project Proposal Template
                 </Button>

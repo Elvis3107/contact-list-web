@@ -43,8 +43,10 @@ export default function ContactView() {
         link.download = proposalTemplateFilename;
         document.body.appendChild(link);
         link.click();
-        link.remove();
-        window.URL.revokeObjectURL(url);
+        setTimeout(() => {
+            link.remove();
+            window.URL.revokeObjectURL(url);
+        }, 0);
     }
 
 

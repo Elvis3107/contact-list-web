@@ -14,3 +14,14 @@
   font-family: 'Montserrat', sans-serif;
   font-size: 12px !important;
 }
+
+.action-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.template-button {
+  white-space: nowrap;
+}
